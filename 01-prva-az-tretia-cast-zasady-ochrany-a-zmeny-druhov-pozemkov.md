@@ -74,6 +74,12 @@ Písmeno c) definuje bonitovanú pôdno-ekologickú jednotku (BPEJ), ktorej kód
 
 Príklad: Na ornej pôde vlastník vysadí pásy drevín s pôdoochrannou funkciou medzi honmi. Ide o poľnohospodársku účelovú zeleň podľa písmena l), plocha zostáva poľnohospodárskou pôdou a nevyžaduje sa odňatie podľa § 17.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/27/2017](https://www.nsud.sk/data/att/414/638704.02302f.pdf) — 26. 11. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-27-2017.md)
+  > „Ustanovenie § 2 ods. 1 písm. a/ zák. č. 161/2005 Z. z. je teda potrebné vyložiť tak, že vlastnícke právo sa vracia k tým nehnuteľným veciam tvoriacim poľnohospodársku pôdu, ktoré v čase prijatia tohto reštitučného zákona i v čase ich vrátenia tvoria poľnohospodársku pôdu (definovanú v ustanovení § 2 písm. b/ zák. č. 220/2004 Z. z.), a - akceptujúc právny názor Ústavného súdu Slovenskej republiky uvedený v náleze III. ÚS 342/2017 z 25. októbra 2017 - aj také nehnuteľnosti, ktoré síce z hľadiska formálneho, teda podľa údajov zapísaných v katastri nehnuteľností sú zapísané inak ako orná pôda, chmeľnice, vinice, ovocné sady, záhrady a trvalé trávne porasty, avšak v skutočnosti sú reálne využívané na poľnohospodárske účely.“
+  *Poznámka:* Rozhodnutie sa týka vymedzenia predmetu reštitúcie podľa zákona č. 161/2005 Z. z., pri ktorom súd vychádza z definície poľnohospodárskej pôdy v § 2 písm. b).
+
 #### DRUHÁ ČASŤ — ZÁSADY TRVALO UDRŽATEĽNÉHO VYUŽÍVANIA POĽNOHOSPODÁRSKEJ PÔDY A OBHOSPODAROVANIA POĽNOHOSPODÁRSKEJ PÔDY A JEJ OCHRANY
 
 ### § 3 — Starostlivosť o poľnohospodársku pôdu
@@ -127,6 +133,12 @@ Odsek 3 sa týka pôdy vo vlastníctve štátu vo vojenskom obvode – užívate
 Odseky 4 až 7 upravujú nariadenie výrubu alebo odstránenia drevín na poľnohospodárskej pôde. Okresný úrad (§ 23 písm. m)) môže výrub nariadiť rozhodnutím, ak je to v záujme udržateľného poľnohospodárskeho využívania pôdy. Pred rozhodnutím musí požiadať orgán ochrany prírody o záväzné stanovisko a určiť mu lehotu najmenej 15 pracovných dní; stanovisko doručené včas ho viaže (odsek 5). Orgán ďalej posudzuje, či dreviny netvoria agrolesnícky systém alebo poľnohospodársku účelovú zeleň (§ 2 písm. k) a l)), a zohľadňuje riziko šírenia škodlivých činiteľov. Účastníkom konania je vlastník alebo užívateľ. Odsek 6 robí z rozhodnutia podľa odseku 4 jediný titul na výrub podľa tohto zákona, s výnimkou výrubu, ktorý nepotrebuje súhlas podľa predpisu o ochrane prírody, a výrubu povoľovaného podľa iných predpisov (poznámka [4c]). Odsek 7 vylučuje rozhodnutie o výrube na pozemkoch, ktoré sú predmetom konania o zmene na lesný pozemok podľa § 9 alebo § 10, ako aj na pozemkoch v pozemkových úpravách.
 
 Príklad: Na neobrábanej ornej pôde mimo obce vyrástol hustý nálet. Vlastník ho nemôže svojvoľne vyrúbať s odvolaním sa na § 3 ods. 1 písm. b); ak výrub vyžaduje súhlas podľa predpisu o ochrane prírody, je potrebné rozhodnutie okresného úradu podľa odseku 4.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžk/57/2018](https://www.nsud.sk/data/att/976/504142.5b1e3d.pdf) — 25. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžk-57-2018.md)
+  > „Keď pri ustálení okruhu účastníkov konania správny orgán okrem § 14 Správneho poriadku prihliadal analogicky aj na ustanovenie § 3 ods. 1 zákona č. 220/2004 Z. z., ktoré upravuje povinnosti a opatrenia, ktoré je povinný každý vlastník, nájomca a správca poľnohospodárskej pôdy vykonávať, a v tejto súvislosti správny orgán ustálil, že povinnostiam musia primerane zodpovedať aj práva, najvyšší súd považuje túto úvahu za zákonnú.“
+  *Poznámka:* Rozhodnutie sa týka okruhu účastníkov konania o odňatí poľnohospodárskej pôdy.
 
 ### § 4 — Ochrana poľnohospodárskej pôdy pred degradáciou
 
@@ -335,6 +347,12 @@ Odsek 3 odkazuje pri prílohách žiadosti na § 9 ods. 4. Odsek 4 zdôrazňuje 
 Odsek 5 obsahuje dôležitú poistku proti zneužitiu. Zmenu podľa odseku 2 písm. a) nemožno povoliť, ak zmena vlastností pozemku je následkom porušenia povinností podľa § 3 ods. 1 písm. a), b) alebo c). Vlastník, ktorý pozemok nechal zarásť alebo zdegradovať zanedbaním starostlivosti, tak nemôže dosiahnuť jeho vyňatie z režimu poľnohospodárskej pôdy a obísť odňatie podľa § 17 a odvod podľa § 12 ods. 2 písm. l).
 
 Príklad: Časť pasienka sa po opakovaných povodniach zmenila na štrkovú lavicu. Vlastník môže žiadať o zmenu druhu pozemku podľa odseku 2 písm. a); ak by však išlo o plochu zarastenú krovinami len preto, že ju roky neobhospodaroval, odsek 5 zmenu vylučuje.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1VCdo/3/2024](https://obcan.justice.sk/content/public/item/a32ad081-9330-45bd-bb15-8cfedce18096) — 27. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1VCdo-3-2024.md)
+  > „Ustanovenie citované pod 22. zhora totiž do výpočtu subjektov oprávnených žiadať orgán ochrany poľnohospodárskej pôdy o rozhodnutie o zmene druhu pozemku (pominúc tu možnosť vydania rozhodnutia tiež z vlastného podnetu na to povolaného orgánu) zahrnulo len vlastníka alebo užívateľa pozemku, žiaden taký status ale oprávnenej osobe podľa zákona č. 161/2005 Z. z. v čase pred vydaním rozhodnutia súdu, ktorým sa vyhovie jej tzv. reštitučnej žalobe, neprislúcha. Aj keby toto z akéhokoľvek dôvodu platiť nemalo, na rozhodnutie o zmene druhu pozemku podľa čl. I § 10 zákona č. 220/2004 Z. z., predstavujúce podklad pre následnú zmenu údajov katastra (teda ani na kladné rozhodnutie o prípadnej žiadosti na ňu oprávneného žiadateľa) nie je právny nárok.“
+  *Poznámka:* Ustanovením „citovaným pod 22.“ je v odôvodnení § 10 ods. 1 zákona č. 220/2004 Z. z. (žiadosť vlastníka alebo užívateľa o rozhodnutie o zmene druhu pozemku). Rozhodnutie veľkého senátu.
 
 ### § 11
 

@@ -320,6 +320,11 @@ Keďže ide o „stanovisko“, nie o rozhodnutie o odňatí, odvod podľa § 12
 
 Príklad: Stavebná firma potrebuje na osem mesiacov zriadiť medzisklad materiálu na trvalom trávnom poraste a potom plochu rekultivovať. Pred začatím si vyžiada stanovisko okresného úradu podľa § 18; ak by sa sklad mal využívať 14 mesiacov, bolo by potrebné rozhodnutie o dočasnom odňatí podľa § 17.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Svk/31/2025](https://obcan.justice.sk/content/public/item/256b1d14-2d3e-425c-9db9-09f4a3b29bc1) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Svk-31-2025.md)
+  > „Ustálenie obsahu požiadavky/návrhu vyvlastniteľa je primárnou povinnosťou správneho orgánu, pričom kasačný súd poukazuje na to, že vyvlastniteľ mal záujem podľa návrhu uzavrieť nájomnú zmluvu a používa pojem dočasný záber, ktorý je charakteristický pre dočasné užívanie poľnohospodárskych pozemkov potrebné v čase výstavby, ako sú napr. manipulačný priestor či zariadenie staveniska a súvisí s možnosťou použitia pozemku bez rozhodnutia o dočasnom odňatí pozemkov z poľnohospodárskeho pôdneho fondu v zmysle § 18 zákona č. 220/2004 Z. z. o ochrane a využívaní poľnohospodárskej pôdy.“
+
 ### § 18a — Rýchlorastúce dreviny na poľnohospodárskej pôde
 
 **Znenie predpisu:**
